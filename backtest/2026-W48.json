@@ -1,0 +1,78 @@
+{
+  "week": "2026-W48",
+  "dates": [
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25",
+    "2026-11-27"
+  ],
+  "generatedAt": "2026-11-29T23:00:01.446Z",
+  "states": {
+    "S3": {
+      "triggeredDays": 0,
+      "avgSoxx1d": null,
+      "nSoxx1d": 0,
+      "avgSoxx3d": null,
+      "nSoxx3d": 0,
+      "avgSoxx5d": null,
+      "nSoxx5d": 0
+    },
+    "S2": {
+      "triggeredDays": 0,
+      "avgSoxx1d": null,
+      "nSoxx1d": 0,
+      "avgSoxx3d": null,
+      "nSoxx3d": 0,
+      "avgSoxx5d": null,
+      "nSoxx5d": 0
+    },
+    "S1": {
+      "triggeredDays": 0,
+      "avgSoxx1d": null,
+      "nSoxx1d": 0,
+      "avgSoxx3d": null,
+      "nSoxx3d": 0,
+      "avgSoxx5d": null,
+      "nSoxx5d": 0
+    },
+    "S0": {
+      "triggeredDays": 0,
+      "avgSoxx1d": null,
+      "nSoxx1d": 0,
+      "avgSoxx3d": null,
+      "nSoxx3d": 0,
+      "avgSoxx5d": null,
+      "nSoxx5d": 0
+    },
+    "S-1": {
+      "triggeredDays": 4,
+      "avgSoxx1d": -1.34,
+      "nSoxx1d": 3,
+      "avgSoxx3d": -4.39,
+      "nSoxx3d": 1,
+      "avgSoxx5d": null,
+      "nSoxx5d": 0
+    }
+  },
+  "summary": {
+    "totalDays": 4,
+    "conditionScores": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "adhesionLabels": [
+      "Below EMA21",
+      "Below EMA21",
+      "Below EMA21",
+      "Below EMA21"
+    ],
+    "statesByDay": [
+      "S-1",
+      "S-1",
+      "S-1",
+      "S-1"
+    ]
+  }
+}
