@@ -1,5 +1,5 @@
 {
-  "_publishedAt": "2026-11-30T16:16:39.842Z",
+  "_publishedAt": "2026-11-30T21:31:10.824Z",
   "fundamentals": {
     "_updated": "2026-11-18T15:18:23.916Z",
     "tickers": {
@@ -312,128 +312,127 @@
     "asOf": "2026-11-27"
   },
   "iv": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "methodVersion": "yahoo-expiry-1600-et-v2",
-    "snapshotTime": "2026-11-27T21:30:13.483Z",
-    "aiPoolMed": 84.2,
-    "aiPoolSkew": 12.5,
-    "aiPoolSkewN": 15,
+    "snapshotTime": "2026-11-30T21:30:13.034Z",
+    "aiPoolMed": 77,
+    "aiPoolSkew": 8.4,
+    "aiPoolSkewN": 20,
     "delta": {
       "basis": "matched-members",
-      "aiPool": -4.3,
+      "aiPool": -1.3,
       "nMatched": 44,
-      "priorDate": "2026-11-25",
-      "gapDays": 2
+      "priorDate": "2026-11-27",
+      "gapDays": 3
     },
     "persistence": {
-      "current": 12.5,
+      "current": 8.4,
       "observations": 20,
-      "firstDate": "2026-10-29",
+      "firstDate": "2026-11-02",
       "sameSignObs": 20,
       "positiveShare": 1,
-      "median5": 12.5,
-      "median20": 8.8,
-      "lag1Corr": 0.609
+      "median5": 12.2,
+      "median20": 9.1,
+      "lag1Corr": 0.533
     },
     "corr": {
       "smh": {
-        "rho": 0.619,
+        "rho": 0.526,
         "n": 17,
         "nDef": 17
       },
       "qqq": {
-        "rho": 0.097,
+        "rho": 0.04,
         "n": 14,
         "nDef": 14
       }
     },
     "pools": {
       "Compute": {
-        "med": 86.2,
+        "med": 72.5,
         "n": 14,
         "nDef": 14,
-        "skew": 9.4,
+        "skew": 5.9,
         "skewN": 5
       },
       "Interconnect": {
-        "med": 99.5,
+        "med": 103.9,
         "n": 11,
         "nDef": 11,
-        "skew": 19,
-        "skewN": 2
+        "skew": 10.9,
+        "skewN": 4
       },
       "Test": {
-        "med": 80.6,
+        "med": 79.7,
         "n": 4,
         "nDef": 4,
-        "skew": 18.5,
+        "skew": 12.2,
         "skewN": 3
       },
       "Energy": {
-        "med": 59.7,
+        "med": 58,
         "n": 5,
         "nDef": 6,
-        "skew": 9.8,
-        "skewN": 1
+        "skew": 13.4,
+        "skewN": 2
       },
       "AI_POOL": {
-        "med": 84.2,
-        "n": 45,
+        "med": 77,
+        "n": 44,
         "nDef": 46,
-        "skew": 12.5,
-        "skewN": 15
+        "skew": 8.4,
+        "skewN": 20
       }
     },
     "ref": {
-      "QQQ": 32,
-      "SMH": 59.7
+      "QQQ": 26.2,
+      "SMH": 51.6
     },
     "tickers": {
-      "NVDA": 78.8,
-      "AMD": 86.2,
-      "ORCL": 69.3,
-      "CRWV": 114.3,
-      "NBIS": 120.5,
-      "ARM": 86.6,
-      "QCOM": 54.7,
-      "MSFT": 33.5,
-      "GOOG": 38.3,
-      "META": 44.3,
-      "AMZN": 40.1,
-      "CORZ": 88.1,
-      "APLD": 102.3,
-      "IREN": 121.8,
-      "MRVL": 115.4,
-      "AVGO": 61.1,
-      "ALAB": 110,
-      "CRDO": 140.7,
-      "LITE": 99.5,
-      "COHR": 99.5,
-      "AXTI": 117.1,
-      "ANET": 64.3,
-      "CIEN": 88.1,
-      "CBRS": 96.5,
-      "GLW": 74.6,
-      "AMAT": 80,
-      "LRCX": 81.6,
-      "TER": 80.6,
-      "ASML": 54.7,
-      "OKLO": 89.2,
-      "CCJ": 52.7,
-      "CEG": 47.9,
-      "BE": 105.3,
-      "GEV": 59.7,
-      "MU": 90.8,
-      "SNDK": 118.4,
-      "WDC": 88.7,
-      "TSM": 59.7,
-      "INTC": 84.2,
-      "STM": 62.7,
-      "TSEM": 94.6,
-      "ADI": 57.5,
-      "TXN": 56.3,
-      "ON": 74,
-      "NVTS": 105.1
+      "NVDA": 67.3,
+      "AMD": 72.5,
+      "ORCL": 68,
+      "CRWV": 113.1,
+      "NBIS": 115.5,
+      "ARM": 87.9,
+      "QCOM": 58.6,
+      "MSFT": 35.4,
+      "GOOG": 41.4,
+      "META": 46.7,
+      "AMZN": 39.9,
+      "CORZ": 86.2,
+      "APLD": 104.7,
+      "IREN": 126,
+      "MRVL": 103.9,
+      "AVGO": 55.1,
+      "ALAB": 108.2,
+      "CRDO": 137,
+      "LITE": 95.5,
+      "COHR": 98.4,
+      "AXTI": 127.1,
+      "ANET": 62.9,
+      "CIEN": 110.3,
+      "CBRS": 107.7,
+      "GLW": 74.3,
+      "AMAT": 72.7,
+      "LRCX": 79.7,
+      "TER": 85.5,
+      "ASML": 56.3,
+      "OKLO": 90,
+      "CCJ": 55.7,
+      "CEG": 51.1,
+      "BE": 118.4,
+      "GEV": 58,
+      "MU": 75.3,
+      "SNDK": 112.2,
+      "WDC": 82.7,
+      "TSM": 52.3,
+      "INTC": 77,
+      "STM": 59.7,
+      "TSEM": 93.7,
+      "ADI": 54.1,
+      "TXN": 53.3,
+      "ON": 64.4
     },
     "skew25": {
       "convention": "put-minus-call",
@@ -442,353 +441,361 @@
       "dividendYield": 0,
       "tickers": {
         "NVDA": {
-          "callIV": 71,
-          "putIV": 80.6,
-          "skew": 9.6,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 67.2,
+          "putIV": 83.9,
+          "skew": 16.7,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         },
         "AMD": {
-          "callIV": 70,
-          "putIV": 93.4,
-          "skew": 23.4,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 77.5,
+          "putIV": 78.8,
+          "skew": 1.3,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         },
         "ORCL": {
-          "callIV": 67.9,
-          "putIV": 75,
-          "skew": 7.1,
+          "callIV": 65.5,
+          "putIV": 69,
+          "skew": 3.5,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "CRWV": {
-          "callIV": 107.9,
-          "putIV": 123.4,
-          "skew": 15.6,
+          "callIV": 107.1,
+          "putIV": 117.7,
+          "skew": 10.6,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "NBIS": {
-          "callIV": 116.3,
-          "putIV": 129.2,
-          "skew": 12.9,
+          "callIV": 111,
+          "putIV": 117.8,
+          "skew": 6.8,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "ARM": {
-          "callIV": 80.8,
-          "putIV": 101.6,
-          "skew": 20.9,
+          "callIV": 83.5,
+          "putIV": 88.9,
+          "skew": 5.4,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "QCOM": {
-          "callIV": 51.7,
-          "putIV": 67.7,
-          "skew": 16,
+          "callIV": 53.4,
+          "putIV": 62.3,
+          "skew": 8.9,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "MSFT": {
-          "callIV": 29,
-          "putIV": 36.2,
-          "skew": 7.2,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 33.3,
+          "putIV": 39,
+          "skew": 5.7,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         },
         "GOOG": {
-          "callIV": 37.8,
-          "putIV": 44.3,
-          "skew": 6.5,
+          "callIV": 38.6,
+          "putIV": 44.6,
+          "skew": 6,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "META": {
-          "callIV": 40.2,
-          "putIV": 44.2,
-          "skew": 4,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 49.4,
+          "putIV": 51.3,
+          "skew": 1.9,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         },
         "AMZN": {
-          "callIV": 37.1,
-          "putIV": 39.9,
-          "skew": 2.8,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 40.8,
+          "putIV": 44.6,
+          "skew": 3.8,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         },
         "CORZ": {
-          "callIV": 83.7,
-          "putIV": 103.4,
-          "skew": 19.7,
+          "callIV": 81,
+          "putIV": 103.6,
+          "skew": 22.6,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "APLD": {
-          "callIV": 100,
-          "putIV": 123.4,
-          "skew": 23.4,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "IREN": {
-          "callIV": 116.6,
-          "putIV": 138.1,
-          "skew": 21.5,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "MRVL": {
-          "callIV": 95.6,
-          "putIV": 116.4,
-          "skew": 20.8,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "AVGO": {
-          "callIV": 51.3,
-          "putIV": 64.4,
-          "skew": 13.1,
-          "expiryDate": "2026-12-07",
-          "dte": 10
-        },
-        "ALAB": {
-          "callIV": 104.4,
-          "putIV": 122.7,
-          "skew": 18.3,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "CRDO": {
-          "callIV": 111.7,
-          "putIV": 136.2,
-          "skew": 24.5,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "LITE": {
-          "callIV": 87.7,
-          "putIV": 111.9,
-          "skew": 24.1,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "COHR": {
-          "callIV": 89.6,
-          "putIV": 116.6,
-          "skew": 27,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "AXTI": {
-          "callIV": 110.2,
-          "putIV": 143.7,
-          "skew": 33.6,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "ANET": {
-          "callIV": 59.7,
-          "putIV": 71.1,
-          "skew": 11.4,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "CIEN": {
-          "callIV": 102.5,
-          "putIV": 131.9,
-          "skew": 29.4,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "CBRS": {
-          "callIV": 92.5,
-          "putIV": 111.8,
-          "skew": 19.3,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "GLW": {
-          "callIV": 69.9,
-          "putIV": 78.4,
-          "skew": 8.5,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "AMAT": {
-          "callIV": 73.2,
-          "putIV": 91.8,
-          "skew": 18.6,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "LRCX": {
-          "callIV": 77.6,
-          "putIV": 87.7,
-          "skew": 10.1,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "TER": {
-          "callIV": 89.6,
-          "putIV": 94.2,
-          "skew": 4.6,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "OKLO": {
-          "callIV": 82.7,
-          "putIV": 99.7,
-          "skew": 17,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "CCJ": {
-          "callIV": 51.2,
-          "putIV": 64.1,
-          "skew": 12.9,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "CEG": {
-          "callIV": 45.2,
-          "putIV": 52.2,
-          "skew": 7,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "BE": {
-          "callIV": 96.6,
-          "putIV": 111.2,
-          "skew": 14.6,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "GEV": {
-          "callIV": 58.8,
-          "putIV": 66.8,
-          "skew": 8,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "MU": {
-          "callIV": 74.9,
-          "putIV": 86.6,
-          "skew": 11.7,
-          "expiryDate": "2026-12-07",
-          "dte": 10
-        },
-        "SNDK": {
-          "callIV": 108.3,
-          "putIV": 122.1,
-          "skew": 13.7,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "WDC": {
-          "callIV": 77,
-          "putIV": 96.4,
-          "skew": 19.5,
-          "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "TSM": {
-          "callIV": 55.4,
-          "putIV": 67.5,
+          "callIV": 98.2,
+          "putIV": 110.3,
           "skew": 12.1,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
+        },
+        "IREN": {
+          "callIV": 122.3,
+          "putIV": 130.3,
+          "skew": 8,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "MRVL": {
+          "callIV": 95.2,
+          "putIV": 96.9,
+          "skew": 1.8,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "AVGO": {
+          "callIV": 71.9,
+          "putIV": 77.6,
+          "skew": 5.6,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "ALAB": {
+          "callIV": 98.2,
+          "putIV": 108.9,
+          "skew": 10.7,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "CRDO": {
+          "callIV": 122.5,
+          "putIV": 131.1,
+          "skew": 8.7,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "LITE": {
+          "callIV": 86.1,
+          "putIV": 97.3,
+          "skew": 11.3,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "COHR": {
+          "callIV": 92.3,
+          "putIV": 98.8,
+          "skew": 6.5,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "AXTI": {
+          "callIV": 133.4,
+          "putIV": 128.7,
+          "skew": -4.6,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "ANET": {
+          "callIV": 58.3,
+          "putIV": 64.5,
+          "skew": 6.2,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "CIEN": {
+          "callIV": 104,
+          "putIV": 125.9,
+          "skew": 21.9,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "CBRS": {
+          "callIV": 97.9,
+          "putIV": 105.1,
+          "skew": 7.2,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "GLW": {
+          "callIV": 68.7,
+          "putIV": 77.8,
+          "skew": 9.1,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "AMAT": {
+          "callIV": 69.4,
+          "putIV": 79.5,
+          "skew": 10.1,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "LRCX": {
+          "callIV": 74.2,
+          "putIV": 81.2,
+          "skew": 7.1,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "TER": {
+          "callIV": 73.2,
+          "putIV": 87.2,
+          "skew": 14,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "ASML": {
+          "callIV": 55.3,
+          "putIV": 56.4,
+          "skew": 1.2,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "OKLO": {
+          "callIV": 87.3,
+          "putIV": 89.2,
+          "skew": 1.9,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "CCJ": {
+          "callIV": 54.1,
+          "putIV": 55.1,
+          "skew": 1,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "CEG": {
+          "callIV": 49.5,
+          "putIV": 54.3,
+          "skew": 4.8,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "BE": {
+          "callIV": 110.9,
+          "putIV": 111.6,
+          "skew": 0.7,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "GEV": {
+          "callIV": 54.3,
+          "putIV": 64.5,
+          "skew": 10.1,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "MU": {
+          "callIV": 77.8,
+          "putIV": 81.4,
+          "skew": 3.6,
+          "expiryDate": "2026-12-09",
+          "dte": 9
+        },
+        "SNDK": {
+          "callIV": 104.6,
+          "putIV": 111.6,
+          "skew": 7,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "WDC": {
+          "callIV": 78.4,
+          "putIV": 82.6,
+          "skew": 4.2,
+          "expiryDate": "2026-12-11",
+          "dte": 11
+        },
+        "TSM": {
+          "callIV": 50.2,
+          "putIV": 54.7,
+          "skew": 4.4,
+          "expiryDate": "2026-12-11",
+          "dte": 11
         },
         "INTC": {
-          "callIV": 81.6,
-          "putIV": 90,
-          "skew": 8.4,
+          "callIV": 73.6,
+          "putIV": 79.5,
+          "skew": 5.9,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "STM": {
-          "callIV": 63.4,
-          "putIV": 73.3,
-          "skew": 10,
+          "callIV": 62.8,
+          "putIV": 64.9,
+          "skew": 2,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "TSEM": {
-          "callIV": 86.3,
-          "putIV": 112.5,
-          "skew": 26.2,
+          "callIV": 92.7,
+          "putIV": 108.6,
+          "skew": 15.9,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "ADI": {
-          "callIV": 54.9,
-          "putIV": 61.5,
-          "skew": 6.6,
+          "callIV": 56.1,
+          "putIV": 54.6,
+          "skew": -1.5,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "TXN": {
-          "callIV": 52.1,
-          "putIV": 61.5,
-          "skew": 9.5,
+          "callIV": 51.4,
+          "putIV": 51.7,
+          "skew": 0.3,
           "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         },
         "ON": {
-          "callIV": 62.4,
-          "putIV": 75.3,
-          "skew": 12.9,
+          "callIV": 66.2,
+          "putIV": 62.1,
+          "skew": -4.1,
           "expiryDate": "2026-12-11",
-          "dte": 14
-        },
-        "NVTS": {
-          "callIV": 96.5,
-          "putIV": 114.3,
-          "skew": 17.8,
-          "expiryDate": "2026-12-11",
-          "dte": 14
+          "dte": 11
         }
       },
       "refs": {
         "QQQ": {
-          "callIV": 25.4,
-          "putIV": 32.7,
-          "skew": 7.3,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 23.8,
+          "putIV": 29.9,
+          "skew": 6.1,
+          "expiryDate": "2026-12-08",
+          "dte": 8
         },
         "SMH": {
-          "callIV": 49.8,
-          "putIV": 68.3,
-          "skew": 18.6,
-          "expiryDate": "2026-12-07",
-          "dte": 10
+          "callIV": 57,
+          "putIV": 56,
+          "skew": -1,
+          "expiryDate": "2026-12-09",
+          "dte": 9
         }
       },
       "pool": {
-        "medianSkew": 13.7,
-        "medianCallIV": 77.6,
-        "medianDte": 14,
+        "medianSkew": 6,
+        "medianCallIV": 74.2,
+        "medianDte": 11,
         "n": 44,
         "nDef": 46
       }
     },
-    "skew25Delta": null
+    "skew25Delta": {
+      "basis": "matched-members",
+      "skew": -8,
+      "call25IV": -0.5,
+      "nMatched": 36,
+      "nRolledExcluded": 7,
+      "priorDate": "2026-11-27",
+      "gapDays": 3
+    }
   },
   "cta": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "asset": "SPY",
-    "volDelever": -0.6885,
+    "volDelever": -0.6366,
     "trendDist": {
-      "ma20": -1.35,
-      "ma50": -3.81,
-      "ma100": -3.84,
-      "ma200": -0.36
+      "ma20": -0.73,
+      "ma50": -3.3,
+      "ma100": -3.38,
+      "ma200": 0.05
     }
   },
   "leveragedEtf": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "instrument": "TQQQ",
     "underlying": "QQQ",
     "targetLeverage": 3,
@@ -796,35 +803,35 @@
     "horizons": {
       "d5": {
         "sessions": 5,
-        "underlyingPct": 0.92,
-        "actualPct": -0.33,
-        "dailyResetModelPct": 0.04,
-        "compoundingVsSimplePct": -2.72,
-        "trackingGapPct": -0.37
+        "underlyingPct": 8.17,
+        "actualPct": 22.26,
+        "dailyResetModelPct": 24.54,
+        "compoundingVsSimplePct": 0.03,
+        "trackingGapPct": -2.28
       },
       "d20": {
         "sessions": 20,
-        "underlyingPct": -9,
-        "actualPct": -29.47,
-        "dailyResetModelPct": -28.84,
-        "compoundingVsSimplePct": -1.85,
-        "trackingGapPct": -0.63
+        "underlyingPct": -4.68,
+        "actualPct": -18.77,
+        "dailyResetModelPct": -17.94,
+        "compoundingVsSimplePct": -3.89,
+        "trackingGapPct": -0.83
       }
     }
   },
   "overnight": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "soxx": {
-      "share20": 0.546,
-      "baseline": 0.0177,
-      "baselineMedian": 0.5283,
+      "share20": 0.5346,
+      "baseline": 0.0058,
+      "baselineMedian": 0.5287,
       "baselineDepth": 252,
       "baselineTarget": 252
     },
     "smh": {
-      "share20": 0.5531,
-      "baseline": 0.0167,
-      "baselineMedian": 0.5364,
+      "share20": 0.5453,
+      "baseline": 0.0083,
+      "baselineMedian": 0.537,
       "baselineDepth": 252,
       "baselineTarget": 252
     }
@@ -2720,7 +2727,7 @@
     }
   },
   "leadership": {
-    "asOf": "2026-11-27",
+    "asOf": "2026-11-30",
     "universe": [
       "SMH",
       "SOXX",
@@ -2753,44 +2760,44 @@
     ],
     "assets": {
       "SMH": {
-        "return6m": -26.53,
-        "return12m": 29.83,
+        "return6m": -26.09,
+        "return12m": 29.6,
         "rank6m": 6,
         "rank12m": 3
       },
       "SOXX": {
-        "return6m": -29.24,
-        "return12m": 42.29,
+        "return6m": -27.58,
+        "return12m": 42.44,
         "rank6m": 7,
         "rank12m": 2
       },
       "XLV": {
-        "return6m": 24.25,
-        "return12m": 17.96,
+        "return6m": 25.01,
+        "return12m": 17.64,
         "rank6m": 1,
         "rank12m": 5
       },
       "XLP": {
-        "return6m": 13.3,
-        "return12m": 21.99,
+        "return6m": 12.64,
+        "return12m": 18.69,
         "rank6m": 2,
         "rank12m": 4
       },
       "XLU": {
-        "return6m": -0.2,
-        "return12m": 1.29,
+        "return6m": 2.44,
+        "return12m": -0.45,
         "rank6m": 4,
         "rank12m": 7
       },
       "XLE": {
-        "return6m": 11,
-        "return12m": 43.16,
+        "return6m": 10.02,
+        "return12m": 43.36,
         "rank6m": 3,
         "rank12m": 1
       },
       "XLK": {
-        "return6m": -15.96,
-        "return12m": 14.79,
+        "return6m": -17.13,
+        "return12m": 14.65,
         "rank6m": 5,
         "rank12m": 6
       }
