@@ -1,5 +1,5 @@
 {
-  "_publishedAt": "2026-11-30T23:00:01.698Z",
+  "_publishedAt": "2026-12-01T14:19:57.595Z",
   "fundamentals": {
     "_updated": "2026-11-18T15:18:23.916Z",
     "tickers": {
@@ -307,9 +307,9 @@
   },
   "fundamentalsAsOf": "2026-11-18",
   "gex": {
-    "netGEX": -17172242.382358976,
-    "flipPoint": 7365,
-    "asOf": "2026-11-27"
+    "netGEX": 2552764.712939906,
+    "flipPoint": 7336,
+    "asOf": "2026-12-01"
   },
   "iv": {
     "asOf": "2026-11-30",
@@ -839,15 +839,15 @@
   "earningsCalendar": {
     "version": {
       "calendar": {
-        "updated": "2026-11-01",
-        "revision": 2
+        "updated": "2026-12-01",
+        "revision": 1
       },
       "events": {
         "updated": "2026-08-01",
         "revision": 0
       }
     },
-    "verifiedAsOf": "2026-11-01",
+    "verifiedAsOf": "2026-12-01",
     "aliases": {
       "GOOG": "GOOGL"
     },
@@ -1024,10 +1024,10 @@
           "endDate": "2026-11-17",
           "title": "Nvidia earnings",
           "knownAsOf": "2026-11-01",
-          "confidence": "confirmed",
+          "confidence": "verified",
           "timing": null,
-          "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873",
-          "verifiedAsOf": "2026-11-01"
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/",
+          "verifiedAsOf": "2026-12-01"
         },
         {
           "ticker": "NVDA",
@@ -1040,6 +1040,18 @@
           "timing": null,
           "sourceUrl": null,
           "verifiedAsOf": "2026-11-01"
+        },
+        {
+          "ticker": "NVDA",
+          "type": "earnings",
+          "date": "2027-05-19",
+          "endDate": "2027-05-19",
+          "title": "Nvidia earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "ORCL": [
@@ -1216,10 +1228,10 @@
           "endDate": "2026-11-03",
           "title": "AMD earnings",
           "knownAsOf": "2026-09-01",
-          "confidence": "confirmed",
-          "timing": "amc",
-          "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-          "verifiedAsOf": "2026-11-01"
+          "confidence": "verified",
+          "timing": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/",
+          "verifiedAsOf": "2026-12-01"
         },
         {
           "ticker": "AMD",
@@ -1232,6 +1244,18 @@
           "timing": null,
           "sourceUrl": null,
           "verifiedAsOf": "2026-11-01"
+        },
+        {
+          "ticker": "AMD",
+          "type": "earnings",
+          "date": "2027-05-04",
+          "endDate": "2027-05-04",
+          "title": "AMD earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "AVGO": [
@@ -1311,14 +1335,14 @@
         {
           "ticker": "AVGO",
           "type": "earnings",
-          "date": "2026-12-10",
-          "endDate": "2026-12-10",
+          "date": "2026-12-09",
+          "endDate": "2026-12-09",
           "title": "Broadcom earnings",
-          "knownAsOf": "2026-07-22",
-          "confidence": "estimated",
-          "timing": null,
-          "sourceUrl": null,
-          "verifiedAsOf": "2026-11-01"
+          "knownAsOf": "2026-11-09",
+          "confidence": "confirmed",
+          "timing": "amc",
+          "sourceUrl": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "MRVL": [
@@ -1441,14 +1465,14 @@
         {
           "ticker": "MRVL",
           "type": "earnings",
-          "date": "2026-12-03",
-          "endDate": "2026-12-03",
+          "date": "2026-12-01",
+          "endDate": "2026-12-01",
           "title": "Marvell earnings",
-          "knownAsOf": "2026-11-01",
-          "confidence": "estimated",
-          "timing": null,
-          "sourceUrl": null,
-          "verifiedAsOf": "2026-11-01"
+          "knownAsOf": "2026-11-06",
+          "confidence": "confirmed",
+          "timing": "amc",
+          "sourceUrl": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results",
+          "verifiedAsOf": "2026-12-01"
         },
         {
           "ticker": "MRVL",
@@ -1509,10 +1533,10 @@
           "endDate": "2026-11-04",
           "title": "Arm Holdings earnings",
           "knownAsOf": "2026-08-01",
-          "confidence": "confirmed",
-          "timing": "amc",
-          "sourceUrl": "https://newsroom.arm.com/news/arm-announces-earnings-release-date-for-second-quarter-fiscal-year-ending-2027",
-          "verifiedAsOf": "2026-11-01"
+          "confidence": "verified",
+          "timing": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/",
+          "verifiedAsOf": "2026-12-01"
         },
         {
           "ticker": "ARM",
@@ -1525,6 +1549,18 @@
           "timing": null,
           "sourceUrl": null,
           "verifiedAsOf": "2026-11-01"
+        },
+        {
+          "ticker": "ARM",
+          "type": "earnings",
+          "date": "2027-05-05",
+          "endDate": "2027-05-05",
+          "title": "Arm Holdings earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "TSM": [
@@ -1992,14 +2028,14 @@
         {
           "ticker": "GEV",
           "type": "earnings",
-          "date": "2027-01-28",
-          "endDate": "2027-01-28",
+          "date": "2027-01-27",
+          "endDate": "2027-01-27",
           "title": "GE Vernova earnings",
-          "knownAsOf": "2026-11-01",
-          "confidence": "estimated",
-          "timing": null,
-          "sourceUrl": null,
-          "verifiedAsOf": "2026-11-01"
+          "knownAsOf": "2026-12-01",
+          "confidence": "scheduled",
+          "timing": "bmo",
+          "sourceUrl": "https://www.gevernova.com/investors/events/4th-quarter-2026-earnings-webcast",
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "ANET": [
@@ -2141,10 +2177,10 @@
           "endDate": "2026-11-03",
           "title": "Arista Networks earnings",
           "knownAsOf": "2026-07-07",
-          "confidence": "confirmed",
-          "timing": "amc",
-          "sourceUrl": "https://www.arista.com/company/news/press-release/24817-pr-20261006",
-          "verifiedAsOf": "2026-11-01"
+          "confidence": "verified",
+          "timing": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1596532/000159653226000252/",
+          "verifiedAsOf": "2026-12-01"
         },
         {
           "ticker": "ANET",
@@ -2157,6 +2193,18 @@
           "timing": null,
           "sourceUrl": null,
           "verifiedAsOf": "2026-11-01"
+        },
+        {
+          "ticker": "ANET",
+          "type": "earnings",
+          "date": "2027-05-04",
+          "endDate": "2027-05-04",
+          "title": "Arista Networks earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "AEHR": [
@@ -2209,10 +2257,22 @@
           "endDate": "2026-11-02",
           "title": "Aehr Test Systems earnings",
           "knownAsOf": "2026-11-01",
-          "confidence": "confirmed",
-          "timing": "amc",
-          "sourceUrl": "https://www.aehr.com/2026/10/aehr-test-systems-to-announce-first-quarter-fiscal-2027-financial-results-on-november-2-2026/",
-          "verifiedAsOf": "2026-11-01"
+          "confidence": "verified",
+          "timing": null,
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1040470/000165495426009385/",
+          "verifiedAsOf": "2026-12-01"
+        },
+        {
+          "ticker": "AEHR",
+          "type": "earnings",
+          "date": "2027-01-07",
+          "endDate": "2027-01-07",
+          "title": "Aehr Test Systems earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ],
       "WOLF": [
@@ -2552,10 +2612,22 @@
           "endDate": "2026-11-04",
           "title": "Wolfspeed earnings",
           "knownAsOf": "2026-10-15",
-          "confidence": "confirmed",
+          "confidence": "verified",
           "timing": null,
-          "sourceUrl": "https://www.wolfspeed.com/company/news-events/news/wolfspeed-inc-announces-date-of-fiscal-first-quarter-earnings-call-for-november-4-2026/",
-          "verifiedAsOf": "2026-11-01"
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000075/",
+          "verifiedAsOf": "2026-12-01"
+        },
+        {
+          "ticker": "WOLF",
+          "type": "earnings",
+          "date": "2027-02-03",
+          "endDate": "2027-02-03",
+          "title": "Wolfspeed earnings",
+          "knownAsOf": "2026-12-01",
+          "confidence": "estimated",
+          "timing": null,
+          "sourceUrl": null,
+          "verifiedAsOf": "2026-12-01"
         }
       ]
     },
