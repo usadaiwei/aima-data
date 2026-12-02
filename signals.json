@@ -1281,7 +1281,7 @@
     "adhesionLabel": "Below EMA21",
     "soxx_1d": -0.5,
     "soxx_3d": 7.22,
-    "soxx_5d": null
+    "soxx_5d": 9.75
   },
   {
     "date": "2026-11-25",
@@ -1304,7 +1304,7 @@
     "adhesionSide": "bear",
     "adhesionLabel": "Below EMA21",
     "soxx_1d": 2.86,
-    "soxx_3d": null,
+    "soxx_3d": 5.29,
     "soxx_5d": null
   },
   {
@@ -1324,6 +1324,18 @@
     "signal": "R1+R2",
     "state": "S0",
     "conditionScore": 1,
+    "adhesionScore": 0,
+    "adhesionSide": "none",
+    "adhesionLabel": "Chop",
+    "soxx_1d": -2.55,
+    "soxx_3d": null,
+    "soxx_5d": null
+  },
+  {
+    "date": "2026-12-02",
+    "signal": "R1+R2",
+    "state": "S0",
+    "conditionScore": 2,
     "adhesionScore": 0,
     "adhesionSide": "none",
     "adhesionLabel": "Chop",
