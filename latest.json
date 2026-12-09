@@ -1,5 +1,5 @@
 {
-  "_publishedAt": "2026-12-08T23:00:01.971Z",
+  "_publishedAt": "2026-12-09T15:57:08.223Z",
   "fundamentals": {
     "_updated": "2026-12-02T15:43:08.498Z",
     "tickers": {
@@ -307,9 +307,9 @@
   },
   "fundamentalsAsOf": "2026-12-02",
   "gex": {
-    "netGEX": -21692588.633644883,
-    "flipPoint": 7330,
-    "asOf": "2026-12-08"
+    "netGEX": -14908060.6030628,
+    "flipPoint": 7331,
+    "asOf": "2026-12-09"
   },
   "iv": {
     "asOf": "2026-12-08",
