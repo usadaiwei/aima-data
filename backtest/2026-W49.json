@@ -7,7 +7,7 @@
     "2026-12-03",
     "2026-12-04"
   ],
-  "generatedAt": "2026-12-09T23:00:01.599Z",
+  "generatedAt": "2026-12-10T23:00:02.528Z",
   "states": {
     "S3": {
       "triggeredDays": 0,
@@ -42,8 +42,8 @@
       "nSoxx1d": 4,
       "avgSoxx3d": -6.05,
       "nSoxx3d": 4,
-      "avgSoxx5d": -6.78,
-      "nSoxx5d": 2
+      "avgSoxx5d": -8.72,
+      "nSoxx5d": 3
     },
     "S-1": {
       "triggeredDays": 1,
